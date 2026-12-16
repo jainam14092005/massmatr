@@ -1,0 +1,6 @@
+{
+  "name": "MessMate",
+  "description": "Smart Meals. Simple Management. Multi-tenant Mess Management SaaS for Indian messes, hostels, tiffin services, and corporate cafeterias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
